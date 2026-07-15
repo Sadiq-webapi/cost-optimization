@@ -1,0 +1,4 @@
+cur_bucket_name             = "my-org-cost-usage-report"
+athena_results_bucket_name  = "my-org-athena-query-results"
+alert_email                 = "devops-alerts@example.com"
+cleanup_dry_run              = true
